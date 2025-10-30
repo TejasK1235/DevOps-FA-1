@@ -1,2 +1,1 @@
-# Demo
-CONFLICT-LINE: branch-B-change
+CONFLICT-LINE: resolved-by-me
