@@ -1,2 +1,2 @@
 # Demo
-CONFLICT-LINE: from-main-2
+CONFLICT-LINE: branch-A-change
