@@ -1,2 +1,2 @@
 # Demo
-CONFLICT-LINE: from-feature
+CONFLICT-LINE: from-main-2
